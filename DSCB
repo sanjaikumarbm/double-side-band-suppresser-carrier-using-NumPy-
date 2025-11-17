@@ -1,0 +1,38 @@
+# double-side-band-suppresser-carrier-using-NumPy-and-Matplotlib-
+
+__Aim:__
+
+To implement and analyze double-side-band-suppresser-carrie using Python's NumPy and Matplotlib libraries.
+
+__Apparatus Required:__ 
+
+1. Software: Python with NumPy and Matplotlib libraries
+   
+2. Hardware: Personal Computer
+
+ 
+__Theory:__
+
+DSB-SC is an amplitude-modulation technique where the carrier is suppressed and only the two sidebands containing the information are transmitted. 
+It is produced by multiplying the message signal with the carrier, which shifts the message to higher frequencies. 
+DSB-SC saves power by not sending the carrier but requires coherent detection at the receiver.
+
+
+__Algorithm:__
+
+1. **Set parameters** — choose carrier freq, message freq, amplitudes, sampling rate and duration.
+2. **Create time axis** — make a time vector covering the duration at the chosen sampling rate.
+3. **Make message** — generate the message waveform (e.g., a cosine or any signal).
+4. **Make carrier** — generate a high-frequency carrier waveform.
+5. **Modulate (DSB-SC)** — combine the message and carrier so that only the sidebands remain (i.e., suppress the carrier during modulation).
+6. **Optional: check spectrum** — compute/display spectrum to verify carrier is suppressed and sidebands appear.
+7. **Transmit/store** — save or send the modulated signal.
+8. **Receive (coherent detection)** — at receiver, regenerate a carrier synchronized in frequency and phase with the transmitter.
+9. **Demodulate** — mix the received signal with the synchronized carrier and low-pass filter the result to recover the message.
+
+
+__Programme:__
+
+__Output:__
+
+__Result:__
